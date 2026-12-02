@@ -1,0 +1,28 @@
+# İşletim Sistemi Dosyaları
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE & Editör Klasörleri
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Bağımlılıklar & Geçici Dosyalar
+node_modules/
+
+*.log
+*.bak
+*.tmp
+.env
+.env.local
+.cache/
